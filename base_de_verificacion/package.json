@@ -1,0 +1,19 @@
+{
+  "name": "prueba_verifiacacion2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@sendgrid/mail": "8.1.6",
+    "dotenv": "17.2.3",
+    "node-fetch": "3.3.2"
+  }
+}
